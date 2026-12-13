@@ -1,4 +1,4 @@
-# Engineering Methodology / Mühendislik Metodolojisi
+# Engineering Methodology
 
 This RF power amplifier was developed following a structured **Systems Engineering V-Model** and **Zero-Hallucination Verification Discipline**, combining analytical physics, commercial EDA simulation, independent adversarial design reviews, and automated CAD verification.
 

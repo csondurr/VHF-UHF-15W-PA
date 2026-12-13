@@ -1,4 +1,4 @@
-# Simulation Performance Summary / Simülasyon Performans Özeti
+# Simulation Performance Summary
 
 > *All RF performance results were obtained using **Keysight ADS 2025 (`hpeesofsim`)** with finite-Q passive models, realistic transformer coupling factors, and 5th-order Harmonic Balance (HB) analysis. Raw netlists and `.s2p` datasets are withheld.*
 

@@ -1,4 +1,4 @@
-# General System Architecture / Genel Sistem Mimarisi
+# General System Architecture
 
 > *Note: This document describes the high-level system architecture and engineering trade-offs. Exact passive component values, matching network topologies, and proprietary biasing schematics are withheld.*
 

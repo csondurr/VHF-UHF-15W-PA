@@ -10,9 +10,7 @@
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-D1242F?style=for-the-badge" alt="License">
 </p>
 
-> **Overview (EN):** **VHF-UHF-15W-PA** is a cost-optimized, 3-stage, dual-band wideband RF power amplifier engineered to cover **70 MHz to 540 MHz** continuously (~2.95 octaves) at **10–13 W CW** directly from low-level SDR or lab signal generator drives (`0 to +5 dBm`). Designed on an economical **2-layer `0.8 mm` FR-4 (`2 oz` Cu)** substrate, the entire cascade was verified in **Keysight ADS 2025** (`S-Parameter` & 5th-order `Harmonic Balance`), audited through independent **PDR/CDR Red-Team reviews**, and finalized in **KiCad 9** with **0 ERC/DRC Errors and 0 Warnings**.
->
-> **Özet (TR):** **VHF-UHF-15W-PA**, düşük seviyeli SDR veya sinyal jeneratörü girişinden (`0..+5 dBm`) doğrudan **10–13 W** çıkış üreten, **70–540 MHz** bandını kesintisiz kapsayan, ekonomik **2 katmanlı `0.8 mm` FR-4 (`2 oz` bakır)** üzerine tasarlanmış 3 kademeli çift-bantlı RF güç yükseltecidir. Tam zincir **Keysight ADS 2025** ile doğrulanmış, bağımsız **PDR/CDR Kırmızı Takım** denetimlerinden geçirilmiş ve **KiCad 9** üzerinde **0 Hata / 0 Uyarı** ile üretime hazır hale getirilmiştir.
+> **Overview:** **VHF-UHF-15W-PA** is a cost-optimized, 3-stage, dual-band wideband RF power amplifier engineered to cover **70 MHz to 540 MHz** continuously (~2.95 octaves) at **10–13 W CW** directly from low-level SDR or lab signal generator drives (`0 to +5 dBm`). Designed on an economical **2-layer `0.8 mm` FR-4 (`2 oz` Cu)** substrate, the entire cascade was verified in **Keysight ADS 2025** (`S-Parameter` & 5th-order `Harmonic Balance`), audited through independent **PDR/CDR Red-Team reviews**, and finalized in **KiCad 9** with **0 ERC/DRC Errors and 0 Warnings**.
 
 ---
 

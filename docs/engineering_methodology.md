@@ -23,6 +23,6 @@ flowchart TD
 3. **Independent Red-Team Design Reviews (PDR & CDR):**
    - Every design milestone underwent an adversarial review targeting single points of failure (SPOFs), bias wiper-open hazards, RF relay hot-switching risks, thermal derating, harmonic compliance, and 2-layer ground return continuity.
 4. **Clean-Room 2-Layer RF Layout Discipline:**
-   - Rather than accepting a congested first-pass auto-routed layout, the PCB underwent a dedicated **Rev2 architectural redesign**: linearizing the RF path, minimizing bottom-layer crossings by 66%, separating DC/bias from RF zones, and embedding self-contained local CAD libraries to guarantee **0 Errors and 0 Warnings** under strict KiCad 9 ERC/DRC rules.
+   - The 2-layer `0.8 mm` FR-4 layout enforces a linear left-to-right `50 Ω` RF signal flow, >99% unbroken bottom-layer ground plane continuity, strict RF/DC zoning, and self-contained local CAD libraries verified to **0 Errors and 0 Warnings** under strict KiCad 9 ERC/DRC rules.
 5. **Staged Hardware Bring-Up (ATP):**
    - A 7-step Acceptance Test Procedure defines power-off continuity checks, current-limited LDO verification, cold-switch interlock validation, quiescent bias calibration into a `50 Ω` dummy load, small-signal stability sweeping, and stepped RF power verification.

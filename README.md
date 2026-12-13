@@ -103,17 +103,17 @@ flowchart LR
   - **Lower Half (`DC & Bias Zone`):** Cleanly separated power regulation, protection, control header, and bias trimmers beneath a dedicated silkscreen/keepout boundary.
   - **Bottom Layer (`B.Cu`):** >99% unbroken solid ground plane stitched with **291 ground vias** (`< λ/20` spacing along RF corridors and directly beneath SMD/TO-220 ground pads).
 
-### Layout Optimization Progress (Rev1 → Rev2 Final)
+### Production PCB Engineering Summary
 
-| Engineering Metric | Rev1 (Initial Pass) | Rev2 (Production-Ready Final) | Improvement |
-| :--- | :---: | :---: | :---: |
-| **Board Footprint** | `128 × 82 mm` (104.9 cm²) | **`145 × 90 mm` (130.5 cm²)** | +24% cleaner, hand-solder friendly |
-| **Heatsink Edge Symmetry** | 25 mm spacing | **40 mm exact symmetry (PA1 – Sensor – PA2)** | Improved thermal spreading |
-| **RF Zone `B.Cu` Ground Interruptions** | `229.5 mm` (68 segments) | **`78.9 mm` (35 short jumps)** | **-66% ground plane cuts** |
-| **RF Routing Geometry** | 90° Manhattan turns | **45° mitered linear `1.48 mm` 50 Ω path** | Lower parasitic discontinuity |
-| **Ground Stitching Vias** | 264 vias | **291 vias** (`< λ/20` at 540 MHz) | Lower return-path inductance |
-| **KiCad 9 Schematic ERC** | 0 Errors, 262 Warnings | **0 Errors, 0 Warnings** | **100% clean** |
-| **KiCad 9 PCB DRC (`--severity-all`)** | 0 Errors, 159 Warnings | **0 Errors, 0 Warnings** | **100% clean** |
+| Engineering Metric | Production Specification |
+| :--- | :--- |
+| **Board Footprint & Stackup** | **`145 × 90 mm`** (130.5 cm²), 2-Layer `0.8 mm` FR-4, `2 oz` Cu |
+| **Heatsink Edge Symmetry** | **40 mm exact spacing** along top edge (PA1 – Thermal Sensor – PA2) |
+| **RF Routing Geometry** | **45° mitered linear `1.48 mm` 50 Ω microstrip** (left-to-right flow) |
+| **Bottom Ground Plane (`B.Cu`)** | **>99% continuous solid GND plane** across the RF section |
+| **Ground Stitching Vias** | **291 ground vias** (`< λ/20` spacing at 540 MHz) |
+| **KiCad 9 Schematic ERC** | **`0 Errors, 0 Warnings`** |
+| **KiCad 9 PCB DRC (`--severity-all`)** | **`0 Errors, 0 Warnings`** (0 unconnected pads, 0 footprint errors) |
 
 ---
 
